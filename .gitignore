@@ -1,0 +1,28 @@
+# Rust
+/target
+
+# Node and Vite
+/node_modules
+/.vite
+
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
+.env
+/.cargo/config.local.toml
+
+# Local SQLite data (F9): DB test/dev không commit — schema thật nằm
+# trong database/migrations/ + database/schema (dump bằng schema:dump).
+/storage/*.sqlite
+/storage/*.sqlite-wal
+/storage/*.sqlite-shm
+/storage/*.sqlite-journal
+
+# Handover 4 chặng (Planner/Coder/Tester/Reviewer): file làm việc tạm,
+# không commit vào repo.
+/.bangiao
